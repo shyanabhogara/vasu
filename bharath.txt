@@ -1,0 +1,6 @@
+marks = {'Chemistry': [67,90,66,32,72,45,60,98], 
+        'Physics': [45,92,72,92,72,34,72,45],
+         'Mathes': [25,69,25,45,69,48,65,85]
+          }
+marks_df = pd.DataFrame(marks, index = ['Subodh', 'Ram', 'Abdul', 'John','Nandini', 'Zoya', 'Shivam', 'James'])
+marks_df
